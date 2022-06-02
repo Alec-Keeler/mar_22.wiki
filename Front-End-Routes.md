@@ -33,6 +33,9 @@ This page displays a table of all users
 Route to page:
 * ```GET /users```
 
+Routes from page:
+* ```GET /users/:id```
+
 # ```/posts```
 This page displays all posts
 
